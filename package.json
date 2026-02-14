@@ -1,0 +1,9 @@
+{
+  "name": "@deepanchor/tsconfig",
+  "version": "1.0.0",
+  "description": "Shared TypeScript configurations for Deep Anchor Studio projects",
+  "license": "MIT",
+  "author": "Deep Anchor Studio <dev@deepanchorstudio.com>",
+  "files": ["base.json", "nextjs.json", "react-native.json", "node.json"],
+  "keywords": ["typescript", "tsconfig", "deepanchor"]
+}
