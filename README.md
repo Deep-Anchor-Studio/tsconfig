@@ -16,7 +16,7 @@ Shared TypeScript configurations for Deep Anchor Studio projects.
 Install from GitHub:
 
 ```bash
-npm install -D deepanchorstudio/tsconfig typescript
+npm install -D Deep-Anchor-Studio/tsconfig typescript
 ```
 
 In your `tsconfig.json`:
